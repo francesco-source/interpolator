@@ -30,7 +30,7 @@ def main():
     parser.add_argument("--T", type=float, default=1.0, help="Time to maturity (years)")
     parser.add_argument("--sigma", type=float, default=0.2, help="Volatility")
     parser.add_argument("--n_paths", type=int, default=200, help="Number of paths")
-    parser.add_argument("--n_steps", type=int, default=1000, help="Number of steps per path")
+    parser.add_argument("--n_steps", type=int, default=100, help="Number of steps per path")
     parser.add_argument("--csv_path", type=str, default="american_call_dataset.csv", help="Path to save CSV file")
     parser.add_argument("--show_plot", action="store_true", help="Show trajectories plot")
 
